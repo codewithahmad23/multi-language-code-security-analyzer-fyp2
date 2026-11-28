@@ -72,7 +72,7 @@ All formal project documentation is maintained inside the [`docs/`](./docs) dire
 
 | Document | Version | Direct Download | View in Repository | Status |
 | :--- | :---: | :--- | :--- | :--- |
-| **Software Requirement Specifications (SRS)** | `v1.1` | **[Open / Download PDF](./docs/SRS_Multi_Language_Code_Security_Analyzer.pdf)** · **[Download DOCX](https://raw.githubusercontent.com/codewithahmad23/multi-language-code-security-analyzer/main/docs/SRS_Multi_Language_Code_Security_Analyzer.docx)** | [`docs/`](./docs) | Complete |
+| **Software Requirement Specifications (SRS)** | `v1.1` | **[Open / Download PDF](./docs/SRS_Multi_Language_Code_Security_Analyzer-2.pdf)** · **[Download DOCX](https://raw.githubusercontent.com/codewithahmad23/multi-language-code-security-analyzer-fyp2/main/docs/SRS_Multi_Language_Code_Security_Analyzer-2.docx)** | [`docs/`](./docs) | Complete |
 | **Software Design Document (SDD)** | — | *Upcoming* | — | Planned |
 
 > **Note:** Click **Open / Download PDF** above to view the complete 31-page SRS v1.1 document (`FR001–FR012`, `NFR001–NFR013`, `UC001–UC012`, 15 UML Diagrams, Logical Data Dictionary, and Requirement Traceability Matrix) directly in your browser, or **Download DOCX** for the editable Word copy.
